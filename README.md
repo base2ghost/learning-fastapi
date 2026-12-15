@@ -10,13 +10,6 @@ More days will be added as I go.
 
 ---
 
-### Code
-
-Check out the tutorial implementation and my calculator exercise here:  
-[github.com/base2ghost/learning-langgraph](https://github.com/base2ghost/learning-langgraph)
-
----
-
 ## About
 
 The purpose of this repository is to document my learning
@@ -49,3 +42,4 @@ process through practical exercises, experiments, and projects.
 | Day 01 | First FastAPI Application      | Completed | [Day 01](src/day01/README.md) |
 | Day 02 | API Testing and Async Requests | Completed | [Day 02](src/day02/README.md) |
 | Day 03 | POST Requests | Completed | [Day 03](src/day03/README.md) |
+| Day 04 | PUT & DELETE Requests | Completed | [Day 04](src/day04/README.md) |
