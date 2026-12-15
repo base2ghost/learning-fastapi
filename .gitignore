@@ -1,4 +1,8 @@
 
+# Git
+**.gitignore
+
 # PyCache
 **.pyc
-src/day2/ai/*
+**/tests/
+**/ai/
