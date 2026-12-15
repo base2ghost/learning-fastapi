@@ -48,3 +48,4 @@ process through practical exercises, experiments, and projects.
 | ------ | ------------------------------ | --------- | ------------------------- |
 | Day 01 | First FastAPI Application      | Completed | [Day 01](src/day01/README.md) |
 | Day 02 | API Testing and Async Requests | Completed | [Day 02](src/day02/README.md) |
+| Day 03 | POST Requests | Completed | [Day 03](src/day03/README.md) |
