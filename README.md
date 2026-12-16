@@ -43,3 +43,4 @@ process through practical exercises, experiments, and projects.
 | Day 02 | API Testing and Async Requests | Completed | [Day 02](src/day02/README.md) |
 | Day 03 | POST Requests | Completed | [Day 03](src/day03/README.md) |
 | Day 04 | PUT & DELETE Requests | Completed | [Day 04](src/day04/README.md) |
+| Day 04 | Improve the Architecture | Completed | [Day 05](src/day05/README.md) |
